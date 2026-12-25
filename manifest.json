@@ -1,19 +1,24 @@
 {
-  "name": "MicroZen",
-  "description": "Enable zen mode for Microsoft Learn site",
-  "version": "1.0",
+  "name": "MSLearn-Zen",
+  "description": "Hides distractions on Microsoft Learn. Unofficial, not affiliated with Microsoft.",
+  "version": "1.1",
   "manifest_version": 3,
+  "icons": {
+    "128": "cloud-128.png"
+  },
   "action": {
     "default_popup": "activate_zen.html",
-    "default_icon": "cloud.png"
+    "default_icon": "cloud-128.png"
   },
-  "permissions": [
-    "storage",
-    "tabs"
-  ],
+  "permissions": ["storage"],
   "content_scripts": [
     {
-      "matches": ["https://learn.microsoft.com/en-us/training/modules/*"],
+      "matches": [
+        "https://learn.microsoft.com/*/training/*",
+        "https://learn.microsoft.com/*/credentials/*",
+        "https://learn.microsoft.com/*/azure/*"
+      ],
+      "css": ["zen.css"],
       "js": ["content.js"],
       "run_at": "document_start"
     }

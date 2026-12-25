@@ -1,0 +1,14 @@
+html.zen {
+    --theme-body-background: #030303;
+    --theme-body-background-medium: #030303;
+    --theme-body-background-dark: #030303;
+}
+
+/* Signed-out visitors keep the header: without "Sign in" their progress is lost. */
+html.zen:not([data-auth-status-determined="true"][data-authenticated="false"]) #ms--site-header,
+html.zen .layout-body-footer,
+html.zen div:has(> .feedback-section),
+html.zen #ms--module-user-feedback,
+html.zen #ms--site-user-feedback-right-rail {
+    display: none !important;
+}
