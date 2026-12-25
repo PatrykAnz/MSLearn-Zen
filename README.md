@@ -1,47 +1,34 @@
-# MSLearn-Zen - Microsoft Learn Zen Mode Extension
+# MSLearn-Zen
 
-# Unofficial extension. Not affiliated with Microsoft.
+Browser extension that makes Microsoft Learn easier to read: it hides everything you don't need while studying and applies a dark theme.
 
-This Chrome extension makes Microsoft Learn training pages easier to read by removing clutter that doenst need to be used when learning. It also applies a custom dark theme.
+> Unofficial personal project, not affiliated with Microsoft.
 
 ## What it does
 
-- **Toggleable Zen Mode**: Toggle on zen mode on and off
-- **Removes Distractions**:
-  - Header section (navigation, search, user menu)
-  - Footer section (links, theme selector, privacy information)
-  - Feedback section ("Was this page helpful?" section)
-- **Custom Dark Theme**
+With Zen mode on:
 
-## Screenshots
+- hides the navigation bar, the footer and the feedback prompts
+- switches Learn to its dark theme with a near-black background (high contrast stays as it is)
+- works on training, credentials and Azure documentation pages (tested in English and Polish)
 
-Below are the before and after views of a Microsoft Learn page with the extension disabled vs enabled.
+The navigation bar stays visible when you are signed out, because Learn saves your progress only after you sign in.
 
-### Before
+| Zen off | Zen on |
+|---|---|
+| ![Learn page with navigation bar and light theme](before.webp) | ![The same page without the navigation bar, dark theme](after.webp) |
 
-<img src="before.png" alt="Before enabling Zen Mode: default Microsoft Learn page with header, footer and feedback UI visible" />
+## Install (Chrome, Edge)
 
-### After
+1. Clone this repository, or download it with **Code > Download ZIP** and unpack it
+2. Open `chrome://extensions` and turn on **Developer mode**
+3. Click **Load unpacked** and select the folder
+4. Reload any Learn tabs that were already open
 
-<img src="after.png" alt="After enabling Zen Mode: simplified page with clutter removed and custom dark theme applied" />
-  
-## How to install
+## Use
 
-### For Chrome/Edge
+Click the extension icon and press **Zen Mode**. The setting applies to all open Learn tabs at once and is remembered.
 
-1. Go to `chrome://extensions/` 
-2. Turn on **Developer mode** (there is a toggle in the top right)
-3. Click **"Load unpacked"**
-4. Select this folder
-5. Done! You should see the extension icon now
+## Permissions
 
-## How to use it
-
-1. Go to any Microsoft Learn training page (like `https://learn.microsoft.com/en-us/training/modules/...`)
-2. Click the extension icon in your toolbar
-3. Click **"Enable Zen Mode"** to hide all the distracting stuff
-4. Click **"Disable Zen Mode"** if you want everything back
-
-## Notes
-
-This is just a personal project I made for myself. It's unofficial and Microsoft has nothing to do with it. Use at your own risk.
+Only `storage`, to remember whether Zen mode is on. The extension collects and sends nothing.
